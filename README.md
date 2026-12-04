@@ -8,8 +8,7 @@ Move your pointer around to gently change the viewing angle. Press **Space** to 
 
 ## Preview
 
-<!-- Add a screenshot of the project at images/preview.png, then uncomment the line below. -->
-<!-- ![Lilium Flower preview](images/preview.png) -->
+![Lilium Flower preview](images/preview.png)
 
 ## Features
 
@@ -39,8 +38,7 @@ You can open `index.html` in a browser that supports WebGL, or visit the live ve
 
 ### تصویر پروژه
 
-<!-- تصویر اسکرین‌شات را در مسیر images/preview.png قرار بده و خط زیر را از حالت کامنت خارج کن. -->
-<!-- ![پیش‌نمایش Lilium Flower](images/preview.png) -->
+![پیش‌نمایش Lilium Flower](images/preview.png)
 
 ### امکانات
 

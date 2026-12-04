@@ -2,7 +2,14 @@
 
 An animated lily made with JavaScript and WebGL. The scene is built from thousands of small points that come together to form the flowers, leaves, stems, and fine details. A few subtle movements and connecting lines give the whole composition a quiet, living feel.
 
+🌸 **[Open the live demo](https://hadipashaw.github.io/lilium-flower/)**
+
 Move your pointer around to gently change the viewing angle. Press **Space** to pause or resume the animation.
+
+## Preview
+
+<!-- Add a screenshot of the project at images/preview.png, then uncomment the line below. -->
+<!-- ![Lilium Flower preview](images/preview.png) -->
 
 ## Features
 
@@ -14,7 +21,9 @@ Move your pointer around to gently change the viewing angle. Press **Space** to 
 
 ## Run it
 
-You can open `index.html` in a browser that supports WebGL, or publish the repository with GitHub Pages.
+You can open `index.html` in a browser that supports WebGL, or visit the live version:
+
+**https://hadipashaw.github.io/lilium-flower/**
 
 ## فارسی
 
@@ -22,7 +31,16 @@ You can open `index.html` in a browser that supports WebGL, or publish the repos
 
 **Lilium Flower** یک گل‌آرایی متحرک است که با JavaScript و WebGL ساخته شده. گل‌ها، برگ‌ها و ساقه‌ها از هزاران نقطه‌ی کوچک شکل گرفته‌اند و با حرکت‌های ظریف و جزئیات ریز، تصویری زنده و آرام ایجاد می‌کنند.
 
+برای دیدن نسخه‌ی آنلاین پروژه می‌توانی از این لینک استفاده کنی:
+
+🌸 **[مشاهده و اجرای پروژه](https://hadipashaw.github.io/lilium-flower/)**
+
 با حرکت دادن نشانگر ماوس می‌توانی زاویه‌ی دید را کمی تغییر بدهی. برای متوقف کردن یا ادامه دادن انیمیشن هم کلید **Space** را فشار بده.
+
+### تصویر پروژه
+
+<!-- تصویر اسکرین‌شات را در مسیر images/preview.png قرار بده و خط زیر را از حالت کامنت خارج کن. -->
+<!-- ![پیش‌نمایش Lilium Flower](images/preview.png) -->
 
 ### امکانات
 
@@ -34,7 +52,7 @@ You can open `index.html` in a browser that supports WebGL, or publish the repos
 
 ### اجرا
 
-کافی است فایل `index.html` را در مرورگری که از WebGL پشتیبانی می‌کند باز کنی. همچنین می‌توانی مخزن را از طریق GitHub Pages منتشر کنی.
+کافی است فایل `index.html` را در مرورگری که از WebGL پشتیبانی می‌کند باز کنی یا از لینک نسخه‌ی آنلاین پروژه استفاده کنی.
 
 ---
 
